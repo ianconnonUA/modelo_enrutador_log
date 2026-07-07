@@ -1,0 +1,17 @@
+# Ignore dataset CSV files (too large for GitHub)
+data/raw/*.csv
+data/raw/*.zip
+
+# Ignore processed RDS files (data splits)
+data/*.rds
+
+# Ignore saved models
+models/*.model
+models/*.rds
+
+# Ignore R session files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron

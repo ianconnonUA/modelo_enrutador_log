@@ -1,0 +1,160 @@
+id,descriptions.pt,descriptions.en,descriptions.es,amenity_category.id,amenity_category.descriptions.pt,amenity_category.descriptions.en,amenity_category.descriptions.es
+PARKADCO,Estacionamento com custo adicional,Parking with additional cost,Estacionamiento con costo adicional,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+VENDMACH,Máquina de venda automática,Vending machine,Máquina expendedora,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+BIKECO,Bicicletas disponíveis com custo adicional,Bikes available with additional cost,Bicicletas disponibles con Costo Adicional,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+SERGUAR,Serviço de babá,Babysitting services,Servicio de niñera,NINO,Para crianças,Facilities for kids,Para niños
+SNA,Lanchonete,Snack bar,Snack bar,ALIM,Refeições,Food & Drinks,Alimentación
+TRABESE,Exclusivo para trabalhadores de atividades essenciais,Essential Workers Only,Exclusivo para trabajadores de actividades esenciales,SST,Higiene e segurança,Sanitary measures,Medidas de higiene y seguridad
+AGCOM,Álcool em gel nas áreas comuns,Free hand sanitizer in common areas,Alcohol en gel en áreas comunes,SST,Higiene e segurança,Sanitary measures,Medidas de higiene y seguridad
+DISC,Casa noturna,Nightclub,Discoteca,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+DRYCLEAN,Serviço de lavagem a seco grátis,Free dry cleaning,Servicio de tintorería gratis,LAVA,Lavanderia,Laundry,Lavandería
+OUSWPOSE,Piscina ao ar livre de temporada,Outdoor pool (seasonal),Piscina al aire libre de temporada,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+SILLAPL,Cadeiras de praia,Beach chairs,Sillas de playa,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+SHKI,Cozinha compartilhada,Shared kitchen,Cocina compartida,ALIM,Refeições,Food & Drinks,Alimentación
+BOD,Serviços para casamentos,Wedding service,Servicios para bodas,RECE,Recepção,Front desk,Servicios de recepción
+BAG,Mensageiro,Bellhop service,Servicio de maletero,RECE,Recepção,Front desk,Servicios de recepción
+GIM,Academia,Gym / Fitness center,Gimnasio,BIEN,Bem-estar,Wellness and Relaxation,Bienestar y relajación
+INTCA,Internet a cabo com custo adicional nas áreas comuns,Cable internet with additional cost in common areas,Internet por cable con costo adicional en zonas comunes,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+SPA,Serviço de spa,Spa service,Servicio de spa,BIEN,Bem-estar,Wellness and Relaxation,Bienestar y relajación
+ESCU,Estacionamento coberto,Covered parking,Estacionamiento cubierto,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+TKT,Venda de ingressos,Ticket sales,Venta de entradas,RECE,Recepção,Front desk,Servicios de recepción
+UTEN,"Utensílios de cozinha, pratos e copos","Kitchen utensils, plates and cups","Utensilios de cocina, platos y tazas",ALIM,Refeições,Food & Drinks,Alimentación
+LAUNDRY,Serviço de lavanderia grátis,Free laundry service,Servicio de lavandería gratis,LAVA,Lavanderia,Laundry,Lavandería
+PISCN,Piscina,Pool,Piscina,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+STA,Acesso às unidades por escadas,Access to units by stairs,Acceso a unidades por escaleras,ACCE,Acessibilidade,Accesibility,Información sobre accesibilidad
+DOCK,Doca,Dock,Muelle,AIRE,Ar livre,Outdoors,Al aire libre
+ADUON,Propriedade somente para adultos,Adults only property,Alojamiento / Hospedaje solo para adultos,REGL,Regras,Rules,Reglas
+BAP,Bar próprio na praia,Bar in beach area,Bar en área de playa,ALIM,Refeições,Food & Drinks,Alimentación
+BOARD,Jogos de mesa,Board games,Juegos de mesa,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+PCLS,Funcionários capacitados em linguagem de sinais,Staff trained in sign language,Personal capacitado en lenguaje de señas,ACCE,Acessibilidade,Accesibility,Información sobre accesibilidad
+AIRTRAN,Traslado ao aeroporto com custo adicional,Airport Shuttle with additional cost,Servicio de traslado al aeropuerto con costo adicional,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+PAREEXCH,Recebimento de pacotes e postagens com custo adicional,Mail & package receiving with additional cost,Recepción de paquetes con costo adicional,RECE,Recepção,Front desk,Servicios de recepción
+PET,Aceita animais de estimação gratuitamente,Pets are allowed for free,Se admiten mascotas gratis,MASC,Animais de estimação,Pet-friendly,Mascotas
+DESAC,Desinfecção das áreas comuns,Common areas cleaned with disinfectant,Desinfección de áreas comunes,SST,Higiene e segurança,Sanitary measures,Medidas de higiene y seguridad
+BAMR,Banheiro adaptado para pessoas com mobilidade reduzida,Bathroom adapted for people with reduced mobility,Baño adaptado para personas con movilidad reducida,ACCE,Acessibilidade,Accesibility,Información sobre accesibilidad
+WAT,Parque aquático,Water park,Parque acuático,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+BAR,Bar,Bar,Bar,ALIM,Refeições,Food & Drinks,Alimentación
+BREAKFST,Café da manhã,Breakfast,Desayuno,ALIM,Refeições,Food & Drinks,Alimentación
+INDSEG,Roupa de segurança descartável para hóspedes,Protective clothing available to guests,Indumentaria segura descartable para huéspedes,SST,Higiene e segurança,Sanitary measures,Medidas de higiene y seguridad
+PARKLIM,Estacionamento limitado,Parking upon availability,Estacionamiento limitado,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+CAMPFIRE,Fogueira,Campfire,Fogata,AIRE,Ar livre,Outdoors,Al aire libre
+PARKING,Estacionamento grátis,Free parking,Estacionamiento gratis,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+PROTPIRV,Cumpre com protocolos sanitários de empresa privada,Certified under private sanitization guidelines,Cumple con protocolos sanitarios de empresa privada,SST,Higiene e segurança,Sanitary measures,Medidas de higiene y seguridad
+LUGADCO,Depósito de bagagem com custo adicional,Luggage storage with additional cost,Servicio de guarda-equipaje con costo adicional,RECE,Recepção,Front desk,Servicios de recepción
+PISCCLI,Piscina climatizada,Heated pool,Piscina climatizada,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+ROOMSVC,Serviço de quarto,Room service,Servicio a la habitación,RECE,Recepção,Front desk,Servicios de recepción
+PING,Pingue-pongue,Ping pong,Ping pong,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+BECL,Clube de praia,Beach club,Club de playa,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+TOST,Torradeira,Toaster,Tostadora,UBIC,Localização e vista,Location and views,Ubicación y paisaje
+ESAL,Estacionamento ao ar livre,Outdoor parking,Estacionamiento al aire libre,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+PICNIC,Área de lazer,Picnic Area,Zona de picnic,AIRE,Ar livre,Outdoors,Al aire libre
+SALJUE,Espaço kids,Kids playroom,Salón de juegos para niños,NINO,Para crianças,Facilities for kids,Para niños
+SMPEALAC,Aceita animais de estimação de pequeno porte com custo adicional,Small pets are allowed upon an additional fee payment,Se admiten mascotas pequeñas con costo adicional,MASC,Animais de estimação,Pet-friendly,Mascotas
+SMO,Área para fumantes,Smoking area,Zona de fumadores,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+PDBEACH,Propriedade diretamente na praia,Property directly on the beach,Propiedad directamente en la playa,UBIC,Localização e vista,Location and views,Ubicación y paisaje
+SOMBR,Guarda-sol,Parasols,Sombrilla,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+PAREFR,Recebimento de postagens grátis,Free mail & package receiving,Recepción de paquetes gratis,RECE,Recepção,Front desk,Servicios de recepción
+MASSAGE,Serviço de massagem,Massages service,Servicio de masajes,BIEN,Bem-estar,Wellness and Relaxation,Bienestar y relajación
+LGTBQ,LGBTQ+ friendly,LGBTQ+ friendly,LGBTQ+ friendly,REGL,Regras,Rules,Reglas
+CAMA,Caixa eletrônico,Cash machine / ATM,Cajero automático,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+BEASAL,Salão de beleza,Beauty salon,Salón de belleza,BIEN,Bem-estar,Wellness and Relaxation,Bienestar y relajación
+VOLT,Tensão elétrica de 220V,220V Eletricity voltage,Tensión eléctrica de 220V,SEGU,Segurança,Security & surveillance,Seguridad
+INV,Acessível para pessoas com mobilidade reduzida,Access and facilities for people with reduced mobility,Accesible para personas con movilidad reducida,ACCE,Acessibilidade,Accesibility,Información sobre accesibilidad
+DISTSOC,Distanciamento social nas áreas comuns,Social distancing measures are in place,Distanciamiento social en áreas comunes,SST,Higiene e segurança,Sanitary measures,Medidas de higiene y seguridad
+FUTSAL,Quadra de futebol de salão,Soccer court,Cancha de fútbol de salón,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+GAMES,Salão de jogos,Game room,Salón de juegos,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+BREEXCH,Café da manhã com custo adicional,Breakfast with additional cost,Desayuno con costo adicional,ALIM,Refeições,Food & Drinks,Alimentación
+AEIND,Opções de comida embalada,Wrapped food options,Opciones de comida envasada,SST,Higiene e segurança,Sanitary measures,Medidas de higiene y seguridad
+RECEP,Recepção com horário limitado,Front desk (limited schedule),Recepción con horario limitado,RECE,Recepção,Front desk,Servicios de recepción
+INROOMD,Serviço de quarto (alimentação),In-room dining,Servicio de comida a la habitación,ALIM,Refeições,Food & Drinks,Alimentación
+MAPCEL,Refeições para celíacos,Gluten free menu,Menú apto para celíacos,ALIM,Refeições,Food & Drinks,Alimentación
+SAUN,Sauna,Sauna,Sauna,BIEN,Bem-estar,Wellness and Relaxation,Bienestar y relajación
+INTPUAREXCH,Wi-Fi nas áreas comuns com custo adicional,WI-FI with extra charge in common areas,Wi-Fi en zonas comunes con costo adicional,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+SECTNI,Playground,Playground,Parque infantil,NINO,Para crianças,Facilities for kids,Para niños
+GOLF,Campo de golfe,Golf course,Campo de golf,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+BSNSC,Business center,Business center,Centro de negocios,TRAB,Para quem viaja a trabalho,Business and workspace,Para quienes viajan por trabajo
+ESCG,Estacionamento próximo grátis,Free parking nearby,Estacionamiento en cercanía gratis,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+SRDIS,Cadeiras de rodas disponíveis,Wheelchair available,Sillas de ruedas disponibles,ACCE,Acessibilidade,Accesibility,Información sobre accesibilidad
+TRANSAIR,Traslado ao aeroporto grátis,Free airport shuttle,Servicio de traslado al aeropuerto gratis,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+SDP,Guarda-sol na praias,Beach umbrellas,Sombrillas de playa,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+ELEV,Elevador,Elevator,Ascensor,ACCE,Acessibilidade,Accesibility,Información sobre accesibilidad
+CAR,Aluguel de carros,Car rentals,Alquiler / Renta de autos,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+BABYSIT,Creche infantil,Children's day care,Guardería infantil,NINO,Para crianças,Facilities for kids,Para niños
+GARD,Jardim,Garden,Jardín,AIRE,Ar livre,Outdoors,Al aire libre
+PISCINF,Piscina infantil,Kids pool,Piscina infantil,NINO,Para crianças,Facilities for kids,Para niños
+NONSMO,Proibido fumar em todos os ambientes,Non-smoking property,Propiedad libre de humo,REGL,Regras,Rules,Reglas
+KAYAK,Caiaque,Kayak,Kayak,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+CFGU,Computadores para uso dos hóspedes,Computers for guests use,Computadora para huéspedes,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+PBAR,Bar na área da piscina,Poolside Bar,Bar en área de piscina,ALIM,Refeições,Food & Drinks,Alimentación
+PROTGOB,Cumpre com os protocolos sanitários do governo,Certified under goverment sanitization guidelines,Cumple con protocolos sanitarios del gobierno,SST,Higiene e segurança,Sanitary measures,Medidas de higiene y seguridad
+ROOF,Terraço,Rooftop terrace,Terraza,AIRE,Ar livre,Outdoors,Al aire libre
+ISV,Serviço de passar roupa,Ironing service,Servicio de planchado,LAVA,Lavanderia,Laundry,Lavandería
+WAKEUP,Serviço de despertador,Wake-up call service,Servicio de despertador,RECE,Recepção,Front desk,Servicios de recepción
+GPG,Luvas para hóspedes,Gloves available to guests,Guantes para huéspedes,SST,Higiene e segurança,Sanitary measures,Medidas de higiene y seguridad
+ELECTCHARG,Carregador para veículos elétricos,Charger for electric vehicles,Cargador para vehículos eléctricos,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+SMPEALFR,Aceita animais de estimação de pequeno porte gratuitamente,Small pets are allowed for free,Se admiten mascotas pequeñas gratis,MASC,Animais de estimação,Pet-friendly,Mascotas
+SAB,Roupas de cama,Bed linens,Sábanas,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+DRCLSE,Serviço de lavagem a seco com custo adicional,Dry cleaning with additional cost,Servicio de tintorería con costo adicional,LAVA,Lavanderia,Laundry,Lavandería
+CHECKWEB,Check-in e check-out web,Web check-in/check-out,Check-in y check-out web,RECE,Recepção,Front desk,Servicios de recepción
+DEP,Cofre na recepção,Safety deposit box in the reception,Caja fuerte en la recepción,RECE,Recepção,Front desk,Servicios de recepción
+LASESU,Serviço de lavanderia com custo adicional,Laundry service with additional cost,Servicio de lavandería con costo adicional,LAVA,Lavanderia,Laundry,Lavandería
+POOLT,Mesa de sinuca,Pool Table,Mesa de pool,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+AIR,Ar-condicionado nas áreas comuns,Air conditioning in common areas,Aire acondicionado en zonas comunes,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+PERTB,Os funcionários usam máscaras,Staff uses masks,El personal usa tapabocas,SST,Higiene e segurança,Sanitary measures,Medidas de higiene y seguridad
+PISTSC,Quadra de squash,Squash court,Cancha de squash,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+MEETROOM,Sala de reuniões,Meeting room,Sala de reuniones,TRAB,Para quem viaja a trabalho,Business and workspace,Para quienes viajan por trabajo
+SERCON,Serviço de concierge,Concierge,Servicio de conserjería,RECE,Recepção,Front desk,Servicios de recepción
+ETES,Festas e shows,Themed events and shows,Fiestas temáticas y espectáculos,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+SOL,Solário,Solarium,Solárium,BIEN,Bem-estar,Wellness and Relaxation,Bienestar y relajación
+PISDESC,Piscina ao ar livre - o ano todo,Outdoor pool (all year),Piscina al aire libre todo el año,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+PEPN,Programa de entretenimento infantil,Children´s entertainment program,Programa de entretenimiento para niños,NINO,Para crianças,Facilities for kids,Para niños
+TGP,Traslado para praia grátis,Free beach transfer,Traslado a la playa gratis,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+SEC24,Segurança 24h,24h security,Seguridad 24 hrs,SEGU,Segurança,Security & surveillance,Seguridad
+ACOM,Unidades adaptadas para pessoas com mobilidade reduzida,Units adapted for people with reduced mobility,Unidades adaptadas a personas con movilidad reducida,ACCE,Acessibilidade,Accesibility,Información sobre accesibilidad
+PISTPO,Quadra poliesportiva,Sports court,Cancha polideportiva,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+PARKWEELCHA,Estacionamento acessível para cadeiras de rodas,Wheelchair accessible parking,Estacionamiento Accesible para sillas de ruedas,ACCE,Acessibilidade,Accesibility,Información sobre accesibilidad
+R24,Recepção 24h,24h front desk,Recepción 24 hrs,RECE,Recepção,Front desk,Servicios de recepción
+KICHET,Cozinha compacta,Kitchenette,Kitchenette,UBIC,Localização e vista,Location and views,Ubicación y paisaje
+TOALPL,Toalhas de praia,Beach towels,Toallas para la playa,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+INSWPOSE,Piscina coberta de temporada,Indoor pool (seasonal),Piscina interior de temporada,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+DART,Dardos,Dart game,Dardos,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+COFF,Cafeteria,Coffee shop,Cafetería,ALIM,Refeições,Food & Drinks,Alimentación
+TVROOM,TV nas áreas comuns,TV in common areas,TV en zonas comunes,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+LOCKS,Lockers,Lockers,Lockers,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+HAIRROOM,Cabeleireiro,Hair salon,Peluquería,BIEN,Bem-estar,Wellness and Relaxation,Bienestar y relajación
+CANCH,Campo de futebol,Soccer field,Cancha de fútbol,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+PEALAC,Aceita animais de estimação com custo adicional,Pets are allowed upon an additional fee payment,Se admiten mascotas con costo adicional,MASC,Animais de estimação,Pet-friendly,Mascotas
+CAS,Cassino,Casino,Casino,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+MVBP,Menu vegetariano (a pedido),Vegetarian menu (on request),Menú vegetariano (bajo petición),ALIM,Refeições,Food & Drinks,Alimentación
+TRANSFREE,Traslado pela região grátis,Free shuttle service,Servicio de traslado en los alrededores gratis,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+BIKE,Bicicletas disponíveis grátis,Free bikes available,Bicicletas disponibles Gratis,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+TPG,Máscaras para hóspedes,Masks available to guests,Tapabocas para huéspedes,SST,Higiene e segurança,Sanitary measures,Medidas de higiene y seguridad
+SENCIC,Caminhada/ciclismo nas imediações,Hiking/cycling in the immediate vicinity,Senderismo/ciclismo en las inmediaciones,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+CAMSEG,Câmera de segurança em áreas comuns,Security cameras in common areas,Cámaras de seguridad en zonas comunes,SEGU,Segurança,Security & surveillance,Seguridad
+UDUON,Alojamento só para adultos,Adults only accommodation,Alojamiento solo para adultos,REGL,Regras,Rules,Reglas
+RESTO,Restaurante,Restaurant,Restaurante,ALIM,Refeições,Food & Drinks,Alimentación
+PRIBEAR,Área de praia privativa,Private beach area,Zona privada de playa,UBIC,Localização e vista,Location and views,Ubicación y paisaje
+STORE,Lojas internas,Shops,Tiendas en la propiedad,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+MNA,Animais de estimação não permitidos,No pets allowed,Mascotas: no se admiten,REGL,Regras,Rules,Reglas
+INTGR,Internet a cabo grátis nas áreas comuns,Free cable internet in common areas,Internet por cable gratis en zonas comunes,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+TENIS,Quadra de tênis,Tennis court,Cancha de tenis,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+TEMP,Medição de temperatura,Temperature control,Control de temperatura,SST,Higiene e segurança,Sanitary measures,Medidas de higiene y seguridad
+TOA,Toalhas,Towels,Toallas,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+HOT,Aquecimento nas áreas comuns,Heating in common areas,Calefacción en zonas comunes,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+SBRA,Sinalização em braile,Braille signage,Señalización en braille o en relieve,ACCE,Acessibilidade,Accesibility,Información sobre accesibilidad
+JCZHTL,Hidromassagem,Hot tub,Bañera / Tina de hidromasaje,BIEN,Bem-estar,Wellness and Relaxation,Bienestar y relajación
+LUGFR,Depósito de bagagem grátis,Free luggage storage,Servicio de guarda-equipaje gratis,RECE,Recepção,Front desk,Servicios de recepción
+PERSEP,Intervalo de desinfecção entre hospedagens,Gap period between guest stays,Periodo de desinfección entre estadías,SST,Higiene e segurança,Sanitary measures,Medidas de higiene y seguridad
+TLS,Toalhas e roupas de cama com custo adicional,Towels and bed linens with additional cost,Toallas y sábanas con costo adicional,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+TPCA,Traslado para praia com custo adicional,Transfer to the beach with additional cost,Traslado a la playa con costo adicional,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+TRANSER,Traslado pela região com custo adicional,Shuttle service with additional cost,Servicio de traslado en los alrededores con costo adicional,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+PISC,Piscina coberta - o ano todo,Indoor pool (all year),Piscina interior todo el año,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+SERCAM,Câmbio de moedas,Currency exchange service,Servicio de cambio de moneda,RECE,Recepção,Front desk,Servicios de recepción
+VALETPRK,Serviço de manobrista,Valet parking,Valet parking,ESTA,Estacionamento e transporte,Parking and Mobility,Estacionamiento y movilidad
+ASAD,Churrasqueira,BBQ area,Asador,ALIM,Refeições,Food & Drinks,Alimentación
+MAMPROT,Vidro de proteção na recepção,Reception glass window,Mampara de protección en recepción,SST,Higiene e segurança,Sanitary measures,Medidas de higiene y seguridad
+METEG,Futebol de mesa,Table Soccer,Fútbol de mesa,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+INFO,Informação turística,Tourist information,Información turística,RECE,Recepção,Front desk,Servicios de recepción
+INGRAH,Wi-Fi grátis nas áreas comuns,Free Wi-Fi in common areas,Wi-Fi gratis en zonas comunes,COMU,Serviços em áreas comuns,Services in common areas,Servicios en áreas comunes
+LIB,Biblioteca,Library,Biblioteca,DIVO,Diversão e lazer,Fun and Leisure,Diversión y ocio
+EXPCH,Check-in e check-out expresso,Express check-in and check-out,Check-in y check-out express,RECE,Recepção,Front desk,Servicios de recepción
